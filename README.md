@@ -1,13 +1,13 @@
 # Streamline
 
+> **Part of Ownline Labs** — *Local-first apps you actually own.*
+
 **[View Full-Screen Screenshot Gallery](https://jackberrycarter.github.io/streamline/)**
 
 A self-managing Plex media automation and curation toolkit — IMDb-powered
 "Best Of TV" auto-curation, shared holiday episode collections, hardlink-safe
 download reclaiming, delete-protection guardrails, and clean end-to-end show
 removal, all written in standard-library Python with zero external packages.
-
-*(Companion to [Cashline](https://github.com/jackberrycarter/cashline), [Lifeline](https://github.com/jackberrycarter/lifeline), [Playline](https://github.com/jackberrycarter/playline), and [Homeline](https://github.com/jackberrycarter/homeline).)*
 
 ## Why this exists
 
@@ -66,6 +66,18 @@ export PLEX_TOKEN="your-plex-token"
 python3 curator/best_of_tv.py --refresh
 python3 curator/holiday_collections.py
 ```
+
+## The Ownline Labs Suite
+
+Local-first, self-hosted apps built to run on hardware you own — no subscriptions, no cloud lock-in.
+
+| App | Domain | What it does |
+|---|---|---|
+| **[Cashline](https://github.com/jackberrycarter/cashline)** | Money | Household cash-flow register, envelope budget, bank sync & AI Coach |
+| **[Lifeline](https://github.com/jackberrycarter/lifeline)** | Health | Nutrition, weight & workout tracker with label scanning & AI Coach |
+| **[Homeline](https://github.com/jackberrycarter/homeline)** | Home | Home Assistant live-wallpaper dashboard & local private voice stack |
+| **Streamline** *(this app)* | Media | Self-managing Plex media autopilot, curation & safe space reclaimer |
+| **[Playline](https://github.com/jackberrycarter/playline)** | Gaming | PlayStation playtime tracker, trophy face-offs & squad leaderboard |
 
 ## License
 
